@@ -14,7 +14,7 @@
 
 pub mod clients;
 mod guide;
-mod tools;
+pub(crate) mod tools;
 
 use std::collections::{HashMap, VecDeque};
 use std::net::SocketAddr;
